@@ -1,0 +1,86 @@
+[
+  {
+    "source": "2026北京初三二模（合集版）",
+    "piece": "C",
+    "status": "待复核",
+    "reason": "未能高可信定位篇目标记"
+  },
+  {
+    "source": "2026北京初三二模（合集版）",
+    "piece": "D",
+    "status": "待复核",
+    "reason": "未能高可信定位篇目标记"
+  },
+  {
+    "source": "L122024北京东城初三二模",
+    "piece": "C",
+    "status": "待复核",
+    "reason": "未能高可信定位篇目标记"
+  },
+  {
+    "source": "L122024北京东城初三二模",
+    "piece": "D",
+    "status": "入库",
+    "reason": "21段，4题"
+  },
+  {
+    "source": "L102025北京西城初三二模",
+    "piece": "C",
+    "status": "入库",
+    "reason": "8段，3题"
+  },
+  {
+    "source": "L102025北京西城初三二模",
+    "piece": "D",
+    "status": "入库",
+    "reason": "20段，7题"
+  },
+  {
+    "source": "L82024北京东城初三一模",
+    "piece": "C",
+    "status": "入库",
+    "reason": "8段，3题"
+  },
+  {
+    "source": "L82024北京东城初三一模",
+    "piece": "D",
+    "status": "入库",
+    "reason": "18段，5题"
+  },
+  {
+    "source": "L72024北京朝阳初三一模",
+    "piece": "C",
+    "status": "待复核",
+    "reason": "未能高可信定位篇目标记"
+  },
+  {
+    "source": "L72024北京朝阳初三一模",
+    "piece": "D",
+    "status": "入库",
+    "reason": "17段，4题"
+  },
+  {
+    "source": "L112025北京昌平初三二模",
+    "piece": "C",
+    "status": "入库",
+    "reason": "8段，3题"
+  },
+  {
+    "source": "L112025北京昌平初三二模",
+    "piece": "D",
+    "status": "入库",
+    "reason": "19段，6题"
+  },
+  {
+    "source": "L92024北京石景山初三一模",
+    "piece": "C",
+    "status": "待复核",
+    "reason": "未能高可信定位篇目标记"
+  },
+  {
+    "source": "L92024北京石景山初三一模",
+    "piece": "D",
+    "status": "入库",
+    "reason": "19段，4题"
+  }
+]
